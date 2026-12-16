@@ -11,5 +11,6 @@ No player records, personal session data, GPS histories, signing keys or private
 | County | FIPS | Revision | Source audit |
 |---|---|---|---|
 | Stevens County, Washington | 53065 | 2026-12-16.1 | [Sources and validation](53065/2026-12-16.1/SOURCES.md) |
+| Kootenai County, Idaho | 16055 | 2026-12-16.1 | [Sources and validation](16055/2026-12-16.1/SOURCES.md) |
 
 Use the app's county manager in version 1.3.4 or later. The catalog is published atomically with all verified parts; the app keeps downloaded counties on disk and only the active county in memory.
